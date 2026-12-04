@@ -1,1 +1,1 @@
-# Custom-Starship
+# Just a random Starship Config to use!!!
