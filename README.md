@@ -1,1 +1,2 @@
-# Just a random Starship Config to use!!!
+# Custom-Starship
+![Example](Example_with_fastfetch.png)
