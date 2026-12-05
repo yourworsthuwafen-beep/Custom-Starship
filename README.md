@@ -1,6 +1,6 @@
 # Custom Starship Instructions
 
-### Pre-Setup: git clone https://github.com/yourworsthuwafen-beep/Custom-Starship
+### Pre-Setup: `git clone https://github.com/yourworsthuwafen-beep/Custom-Starship` to `~`
 
 ① Backup your current Starship config if needed (and if you have one): `mv ~/.config/starship.toml ~/.config/starship.toml.bak`
 
