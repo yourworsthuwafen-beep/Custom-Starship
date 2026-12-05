@@ -14,7 +14,7 @@ How to use fastfetch config
 
 ①  Backup `~/.config/fastfetch` for future use, if ya want ofc. : `mv ~/.config/fastfetch ~/.config/fastfetch.bak`
 
-② Move fastfetch.zip into .config as fastfetch (Please backup your Fastfetch config before this) :
+② Move fastfetch into .config as `fastfetch` (Please backup your Fastfetch config before this) :
 `mv fastfetch ~/.config/fastfetch`
 
 ③  Your kinda done! YaY
