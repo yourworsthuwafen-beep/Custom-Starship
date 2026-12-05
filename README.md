@@ -4,7 +4,7 @@
 
 ① Backup your current Starship config if needed (and if you have one): `mv ~/.config/starship.toml ~/.config/starship.toml.bak`
 
-② Move `customs-starship.toml` into `~/.config` as `starship.toml`: `mv customs-starship.toml ~/.config/starship.toml`
+② Move `customs-starship.toml` into `~/.config` as `starship.toml`: `cp -r customs-starship.toml ~/.config/starship.toml`
 
 ③ Restart your terminal (or run `exec $SHELL`) to see it in action!
 
