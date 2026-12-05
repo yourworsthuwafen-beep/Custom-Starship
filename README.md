@@ -12,12 +12,10 @@
 
 How to use fastfetch config
 
-① Unzip fastfetch.zip: `unzip fastfetch.zip`
+①  Backup `~/.config/fastfetch` for future use, if ya want ofc. : `mv ~/.config/fastfetch ~/.configfastfetch.bak`
 
-② Backup `~/.config/fastfetch` for future use, if ya want ofc. : `mv ~/.config/fastfetch ~/.config/fastfetch.bak`
-
-③ Move fastfetch.zip into .config as fastfetch (Please backup your Fastfetch config before this) :
+② Move fastfetch.zip into .config as fastfetch (Please backup your Fastfetch config before this) :
 `mv fastfetch ~/.config/fastfetch`
 
-④ Your kinda done! YaY
+③  Your kinda done! YaY
 
