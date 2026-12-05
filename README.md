@@ -1,7 +1,14 @@
-# Custom-Starship
-![Example](Example_with_fastfetch.png)
+# Custom Starship Instructions
+
+① Backup your current Starship config if needed (and if you have one): `mv ~/.config/starship.toml ~/.config/starship.toml.bak`
+
+② Move `customs-starship.toml` into `~/.config` as `starship.toml`: `mv customs-starship.toml ~/.config/starship.toml`
+
+③ Restart your terminal (or run `exec $SHELL`) to see it in action!
 
 # Fastfetch Config is provided
+
+![Example](Example_with_fastfetch.png)
 
 How to use fastfetch config
 
@@ -13,3 +20,4 @@ How to use fastfetch config
 `mv fastfetch ~/.config/fastfetch`
 
 ④ Your kinda done! YaY
+
